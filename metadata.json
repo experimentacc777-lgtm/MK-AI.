@@ -1,0 +1,8 @@
+{
+  "name": "MK AI",
+  "description": "A production-ready AI application featuring smart multi-lingual chat, real-time voice conversation, image generation, analysis, and animation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
